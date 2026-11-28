@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Switch-inspired Joy-Con split badge in Gamer520 Red & White -->
+    <!-- Left Joy-Con (Red #E52329) -->
+    <path
+        android:fillColor="#E52329"
+        android:pathData="M34,26 C26.3,26 20,32.3 20,40 L20,68 C20,75.7 26.3,82 34,82 L50,82 L50,26 Z" />
+    <!-- Left stick circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,44 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0" />
+    <!-- Right Joy-Con (Gold/White frame #EEEEEE) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,26 L74,26 C81.7,26 88,32.3 88,40 L88,68 C88,75.7 81.7,82 74,82 L56,82 Z M61,32 L61,76 L74,76 C78.4,76 82,72.4 82,68 L82,40 C82,35.6 78.4,32 74,32 Z" />
+    <!-- Right stick dot -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M71.5,58 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0" />
+</vector>
